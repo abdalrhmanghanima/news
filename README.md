@@ -9,6 +9,7 @@ News App allows users to browse the latest news by categories, read full article
 
 ---
 
+
 ## 🚀 Features
 - Browse Latest News
 - News Categories (Sports, Business, etc.)
